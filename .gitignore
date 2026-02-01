@@ -1,0 +1,33 @@
+# Dépendances Node
+node_modules/
+
+# Logs
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Fichiers système
+.DS_Store
+Thumbs.db
+
+# Environnements
+.env
+
+# Build / fichiers générés
+dist/
+build/
+
+# Dossier public généré par Webpack
+server/public/
+
+# Cache Webpack
+.cache/
+.parcel-cache/
+
+# IDE / éditeurs
+.vscode/
+.idea/
+
+# Fichiers temporaires
+*.tmp
+*.swp

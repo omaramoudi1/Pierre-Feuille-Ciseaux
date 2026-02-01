@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>PFC - Contre IA</title>
+  <link rel="stylesheet" href="/css/styles.css" />
+  <link rel="stylesheet" href="/css/pfc.css" />
+</head>
+
+<body data-mode="ai">
+  <main class="container">
+    <header class="top">
+      <h1>Pierre-Feuille-Ciseaux (IA)</h1>
+      <div id="role" class="pill">—</div>
+    </header>
+
+    <section class="panel">
+      <p id="status" class="status">Connexion…</p>
+
+      <div class="match-info">
+        <p id="round" class="round"></p>
+        <p id="score" class="score"></p>
+      </div>
+
+      <div class="moves">
+        <button id="btn-rock" class="move" disabled>
+          <img src="/assets/rock.png" alt="Pierre" />
+          <span>Pierre</span>
+        </button>
+        <button id="btn-paper" class="move" disabled>
+          <img src="/assets/paper.png" alt="Feuille" />
+          <span>Feuille</span>
+        </button>
+        <button id="btn-scissors" class="move" disabled>
+          <img src="/assets/scissors.png" alt="Ciseaux" />
+          <span>Ciseaux</span>
+        </button>
+      </div>
+
+      <div class="result">
+        <p id="resultText">—</p>
+      </div>
+
+      <div class="actions">
+        <button id="btn-restart" disabled>Nouvelle partie</button>
+        <a class="link" href="/">Accueil</a>
+      </div>
+    </section>
+  </main>
+</body>
+</html>
